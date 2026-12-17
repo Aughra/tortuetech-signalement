@@ -1,4 +1,4 @@
-# tortuetech-signalements
+# tortuetech-signalement
 
 Le backlog public de [tortuetech.com](https://tortuetech.com) : signaler une erreur, un contenu obsolète,
 un lien cassé ou proposer une amélioration. Tout passe par les **issues**.

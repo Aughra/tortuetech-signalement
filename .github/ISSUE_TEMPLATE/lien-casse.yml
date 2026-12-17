@@ -1,0 +1,38 @@
+name: "Lien cassé"
+description: "Un lien interne ou externe ne répond plus"
+title: "[Lien cassé] "
+labels: ["lien-casse"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Les champs page, adresse et langue sont remplis automatiquement si tu arrives depuis le bloc « Une erreur ? » d'une page du site.
+  - type: input
+    id: page-title
+    attributes:
+      label: Page concernée
+    validations:
+      required: true
+  - type: input
+    id: page-url
+    attributes:
+      label: Adresse de la page
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: "Le lien concerné et où il se trouve"
+      description: "Le fait, pas l'impression : une commande et son message d'erreur, une valeur qui diffère, une étape qui manque."
+    validations:
+      required: true
+  - type: dropdown
+    id: locale
+    attributes:
+      label: Langue de la page
+      options:
+        - fr
+        - en
+      default: 0
+    validations:
+      required: true

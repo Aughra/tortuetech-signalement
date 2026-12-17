@@ -1,0 +1,6 @@
+# Pas d'issue libre : sans adresse de page, une issue n'est pas traitable.
+blank_issues_enabled: false
+contact_links:
+  - name: Le site
+    url: https://tortuetech.com
+    about: Les guides et articles dont ce dépôt suit les corrections.

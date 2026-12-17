@@ -1,0 +1,38 @@
+name: "Outdated content"
+description: "The page describes an outdated version"
+title: "[Outdated] "
+labels: ["obsolete"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Page, address and language are filled in automatically if you come from the "An error?" block of a site page.
+  - type: input
+    id: page-title
+    attributes:
+      label: Page
+    validations:
+      required: true
+  - type: input
+    id: page-url
+    attributes:
+      label: Page address
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: "What has changed"
+      description: "The fact, not the impression: a command and its error message, a value that differs, a missing step."
+    validations:
+      required: true
+  - type: dropdown
+    id: locale
+    attributes:
+      label: Page language
+      options:
+        - fr
+        - en
+      default: 1
+    validations:
+      required: true
